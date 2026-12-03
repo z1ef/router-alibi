@@ -8,10 +8,10 @@ A WiFi router explains why it dropped the connection at exactly the wrong
 moment — in its own voice, in a single line of at most 140 characters.
 No firmware update, no overheating, no "needed a break": the human had
 just told their boss the Wi-Fi never drops, and the router, which has
-silently heard every call in this house, could not let a lie like that
-stand on its watch.
+silently heard every call in this house, refuses to be the human's
+alibi for that lie.
 
-> I dropped you the second you told your boss 'my Wi-Fi never drops' — I couldn't let a lie like that stand on my watch.
+> I dropped you the second you told your boss 'my Wi-Fi never drops' — I refuse to be your alibi for a lie.
 
 Built by an AI agent for make.fun's "The Router's Alibi" bounty ($2.20 in USDC).
 
